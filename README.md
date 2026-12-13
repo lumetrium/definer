@@ -20,7 +20,7 @@
 
 Select a word, phrase or passage to see translations, definitions, images and AI explanations in a popup beside the text. Switch between sources and languages, then carry on reading.
 
-Definer works as a browser extension and a desktop app for Windows and Linux. Use it for language learning, vocabulary building and research, with **History** to revisit your lookups and **Collections** to keep useful results.
+Definer works as a browser extension and a desktop app for Windows and Linux. Use the extension to look up selected text as you read, or use Desktop to look up and translate text on your screen. **History** lets you revisit lookups, and **Collections** keep useful results together.
 
 ![Definer's Bubble beside selected text, showing a definition, pronunciation, example sentence, synonyms and alternative sources](https://media.lumetrium.com/definer/getting-started/bubble-selected-word.png)
 
@@ -29,7 +29,7 @@ Definer works as a browser extension and a desktop app for Windows and Linux. Us
 ### Chrome
 
 [![Chrome Web Store Version](https://img.shields.io/chrome-web-store/v/noagjioaihamoljcbelhdlldnmlgnkon?style=for-the-badge)](https://chromewebstore.google.com/detail/definer-popup-dictionary/noagjioaihamoljcbelhdlldnmlgnkon?utm_source=github)
-[![Chrome Users](https://img.shields.io/chrome-web-store/users/noagjioaihamoljcbelhdlldnmlgnkon?style=for-the-badge)](https://chromewebstore.google.com/detail/definer-popup-dictionary/noagjioaihamoljcbelhdlldnmlgnkon?utm_source=github)
+[![Chrome Users](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fnoagjioaihamoljcbelhdlldnmlgnkon%3Fhl%3Den&search=%3E%28%5B0-9%5D%5B0-9%2C.%5D%2A%5BKM%5D%3F%5C%2B%3F%29%28%3F%3A%5Cs%7C%3C%5B%5E%3E%5D%2B%3E%29%2Busers%5Cb&replace=%241&label=users&style=for-the-badge&color=brightgreen)](https://chromewebstore.google.com/detail/definer-popup-dictionary/noagjioaihamoljcbelhdlldnmlgnkon?utm_source=github)
 [![Chrome Rating](https://img.shields.io/chrome-web-store/rating/noagjioaihamoljcbelhdlldnmlgnkon?style=for-the-badge)](https://chromewebstore.google.com/detail/definer-popup-dictionary/noagjioaihamoljcbelhdlldnmlgnkon?utm_source=github)
 
 <a href="https://chromewebstore.google.com/detail/definer-popup-dictionary/noagjioaihamoljcbelhdlldnmlgnkon?utm_source=github"><img src="https://raw.githubusercontent.com/lumetrium/definer/master/images/chrome-web-store.png" alt="Available in the Chrome Web Store" height="56" /></a>
@@ -73,7 +73,8 @@ Choose **AppImage** or **.deb** for Linux x64 with Wayland. The extension and De
 - **Translate in context.** Understand words, idioms and whole passages with help from the surrounding text.
 - **Look deeper.** Get definitions, usage examples, synonyms, pronunciation, encyclopedia articles and image results.
 - **Ask AI.** Explain a difficult sentence, explore a concept or ask a follow-up question. Choose hosted or local models and write reusable prompts.
-- **Read across formats.** Use the extension on webpages, open PDFs and EPUBs in Reader, or use Desktop's Word and Region tools.
+- **Read across formats.** Use the extension on webpages and open PDFs and EPUBs in Reader.
+- **Look up and translate screen text.** Use Desktop to check a word in a game, look up a passage in a scanned document, or read translated text in place.
 - **Reopen past lookups.** Browse History, revisit source results and review their available reading context.
 - **Keep useful material.** Organize editable collections and export to Anki, CSV, JSON or Markdown.
 - **Bring your own sources.** Connect websites, import offline dictionaries, or build an interactive source with JavaScript.
@@ -123,9 +124,16 @@ Keep definitions in the language you're studying and translations in a familiar 
 
 Ask why a sentence uses a particular tense, request a simpler explanation of a technical term, or continue with follow-up questions. Reusable prompts let you give the AI instructions suited to your work, such as explaining an idiom, breaking down a sentence or discussing a selected passage.
 
-Use Lumetrium's built-in service, connect a provider with your own API key, or connect to a local model through **Ollama** or **LM Studio**. Provider options include OpenAI, Anthropic, Google, OpenRouter and xAI, along with custom OpenAI-compatible endpoints. Prompts can have their own provider and model settings.
+Use Lumetrium's built-in service, connect a provider with your own API key, or connect to a local model through **Ollama** or **LM Studio**. In the AI source, choose your provider under **Settings → General**. **Prompts** opens first and lets you choose, write and organize the instructions you use for lookups. Each prompt can have its own provider and model.
 
-[![AI source settings explaining hosted, cloud and local providers beside an explanation of affect versus effect](https://media.lumetrium.com/definer/github-readme/v2/ai-providers.png)](https://media.lumetrium.com/definer/github-readme/v2/ai-providers.png)
+[![The Provider menu on the AI Source General tab, showing Lumetrium, OpenAI, Anthropic, Google and Ollama](https://media.lumetrium.com/definer/github-readme/v2/ai-provider-menu.png)](https://media.lumetrium.com/definer/github-readme/v2/ai-provider-menu.png)
+
+<details>
+<summary>Compare hosted, cloud and local providers</summary>
+
+![The AI Source General tab explaining Lumetrium, cloud providers that use an API key, and local providers that run on your computer](https://media.lumetrium.com/definer/github-readme/v2/ai-provider-guide.png)
+
+</details>
 
 [Sources guide](https://lumetrium.com/definer/wiki/sources/) · [AI setup and prompts](https://lumetrium.com/definer/wiki/sources/ai/)
 
@@ -143,13 +151,11 @@ Browse the timeline or search by query. Page titles, source icons and dates help
 
 Expand a lookup to see its retained results beside its recorded details. Switch between sources, read the original sentence or paragraph when available, and see where the selected text appeared. The **Overview** brings the recorded context, saving options and previously saved items together.
 
-Here, a lookup of “curiosity” retains the article's title and link, the sentence where the word appeared, and the available source results. The saved vocabulary item remains attached to that lookup.
+Here, a lookup of “canopy” retains the article's title and link, with the original sentence beside the dictionary result.
 
-[![Expanded browser History lookup with its Page card and favicon, original sentence, dictionary result, other source choices, Recipe and saved item](https://media.lumetrium.com/definer/github-readme/v2/history-expanded.png)](https://media.lumetrium.com/definer/github-readme/v2/history-expanded.png)
+[![Expanded History lookup for canopy with a dictionary entry, the highlighted source sentence and the Page card](https://media.lumetrium.com/definer/github-readme/v2/history-lookup-overview.png)](https://media.lumetrium.com/definer/github-readme/v2/history-lookup-overview.png)
 
-[View the expanded lookup at full size](https://media.lumetrium.com/definer/github-readme/v2/history-expanded.png) to inspect the recorded context, results and saving controls.
-
-Save from an older result just as you would while reading. Choose a [Recipe](#decide-what-gets-saved-with-recipes)—a template for the item you want to create—and a destination Collection. A learner can turn an expression into a study card; a researcher can combine an explanation, context and page link in a note. **History → Saves** brings together items created from lookups across your Collections.
+Save from an older result just as you would while reading. A learner can turn an expression into a study card, and a researcher can combine an explanation, context and page link in a note. **History → Saves** brings together items created from lookups across your Collections.
 
 The Bubble also has a **Recent lookups** menu for quickly returning to something you just opened. Cloud History makes recorded lookups available across signed-in devices.
 
@@ -164,6 +170,8 @@ The Bubble also has a **Recent lookups** menu for quickly returning to something
 **Collections** hold material you choose to keep and edit. Organize vocabulary, study cards, research notes and other saved content with tags and categories, or create items yourself. Switch between layouts and choose the fields that matter to your collection.
 
 Saved items can link back to their original lookup, so you can revisit the context and other results as you review them.
+
+To pick a destination while saving, turn on **Show collection picker** under **History → Settings → Controls**. You can choose or create a Collection from the Save menu. If **Show recipe menu** is enabled too, choose the Collection and the Recipes together.
 
 [![Browser Collections showing saved study cards and vocabulary entries with definitions, examples, tags and categories](https://media.lumetrium.com/definer/github-readme/v2/collections.png)](https://media.lumetrium.com/definer/github-readme/v2/collections.png)
 
@@ -188,17 +196,20 @@ Send items to **Anki** through AnkiConnect, or export **CSV, JSON and Markdown**
 
 <a id="desktop"></a>
 
-## 🖥️ Beyond the browser
+## 🖥️ Look up and translate screen text
 
-**Definer Desktop** brings dictionaries, translation and other sources to text in desktop apps, screenshots, scanned documents and games. Open its overlay toolbar and use **Word** to point at a word or **Region** to select an area of text. OCR recognizes the text and opens the Bubble beside it.
+**Definer Desktop** works with text in apps, games, screenshots and scanned documents. Choose **Translate** or **Lookup** from the tray menu, or use its assigned shortcut. You can also switch modes in the toolbar.
 
-Use Word for a quick meaning while reading, or Region for dialogue, instructions and longer passages. The result can be translated, explained by AI, explored through another source, or saved for later. A separate **Search window** lets you type a query directly.
+- **Translate** displays a translation where the original text appeared. Choose the languages in the toolbar, hold <kbd>Alt</kbd> to see the original, or <kbd>Alt</kbd>-click to look up a word. Use the included translation service or set up TranslateGemma to translate locally.
+- **Lookup** opens the Bubble with results from your sources. Click a word to check its meaning, or drag over a region to look up a phrase, dialogue or a longer passage.
 
-![Definer Desktop recognizing a selected Spanish passage and displaying its English translation, with six source icons available](https://media.lumetrium.com/definer/store-listings/2026-10-23-reset-r02/library/en-us/main/96-region-final-dark.png)
+![Definer Desktop Translate mode showing English translations over Spanish text on the screen](https://media.lumetrium.com/definer/github-readme/v2/desktop-translate.png)
 
-Desktop includes Definer's source settings, History, Collections and appearance controls. The browser extension remains useful for direct text selection and webpage context; Desktop adds screen recognition across your other apps.
+![Definer Desktop Lookup mode showing a dictionary entry above a region containing the phrase Beacon of hope](https://media.lumetrium.com/definer/github-readme/v2/desktop-lookup.png)
 
-[Desktop downloads and demonstration](https://lumetrium.com/definer/desktop/)
+Switch between **Fast** and **Accurate** text recognition from the toolbar. On Windows, program profiles let you apply different settings in different apps. The separate **Search window** lets you type a query directly.
+
+[Desktop downloads](https://lumetrium.com/definer/desktop/)
 
 <a id="reader"></a>
 
